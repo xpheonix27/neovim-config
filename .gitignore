@@ -1,0 +1,15 @@
+# Neovim swap, backup, & undo files
+*.swp
+*.swo
+*.swn
+*-
+*.bak
+
+# Local workspace / LSP cacahe files
+.luarc.json
+.nlsp-settings/
+.neoconf-json
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
