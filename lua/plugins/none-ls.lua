@@ -11,9 +11,10 @@ return {
 
 				--C/C++
 				null_ls.builtins.formatting.clang_format,
-				--		null_ls.builtins.diagnostics.cpplint,
+				null_ls.builtins.diagnostics.clang-tidy,
+
 				--Python
-				--        null_ls.builtins.formatting.ruff,
+				null_ls.builtins.formatting.black,
 
 				--Java
 				null_ls.builtins.formatting.google_java_format,
